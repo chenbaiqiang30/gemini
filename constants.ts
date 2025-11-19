@@ -1,0 +1,9 @@
+export const ANIMATION_CONFIG = {
+  ROSE_COUNT: 40,
+  MIN_DURATION: 6,
+  MAX_DURATION: 12,
+  MIN_DELAY: 0,
+  MAX_DELAY: 5,
+  MIN_SCALE: 0.5,
+  MAX_SCALE: 1.5,
+};
